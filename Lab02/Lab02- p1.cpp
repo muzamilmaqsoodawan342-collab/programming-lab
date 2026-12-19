@@ -18,7 +18,7 @@ using namespace std;
 int main()
 {
     string patientName = "Muzamil Awan";
-    int age = 24;
+    int age = 18;
     double temperature = 98.6;
     char bloodGroup = 'B';
     bool isAdmitted = false;
