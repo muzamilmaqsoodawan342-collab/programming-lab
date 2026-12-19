@@ -17,7 +17,7 @@ using namespace std;
 
 int main()
 {
-    string patientName = "Muzamil awan";
+    string patientName = "Muzamil Awan";
     int age = 18;
     double temperature = 98.6;
     char bloodGroup = 'B';
